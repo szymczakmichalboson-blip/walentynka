@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Walentynka 💖</title>
+  <style>
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ff5f9e, #ffc371);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      margin: 0;
+    }
+
+    .card {
+      background: white;
+      padding: 40px 50px;
+      border-radius: 24px;
+      text-align: center;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 30px;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    button {
+      font-size: 1.1rem;
+      padding: 12px 26px;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    }
+
+    .yes {
+      background: #ff4081;
+      color: white;
+    }
+
+    .no {
+      background: #ddd;
+      color: #666;
+      cursor: not-allowed;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Czy zostaniesz moją walentynką? 💘</h1>
+    <div class="buttons">
+      <button class="yes" onclick="accept()">Tak</button>
+      <button class="no" disabled>Nie</button>
+    </div>
+  </div>
+
+  <script>
+    function accept() {
+      document.querySelector('.card').innerHTML = `
+        <h1>💖 Wiedziałem! 💖</h1>
+        <p>Dziękuję, moja Walentynko 😘</p>
+      `;
+    }
+  </script>
+</body>
+</html>
